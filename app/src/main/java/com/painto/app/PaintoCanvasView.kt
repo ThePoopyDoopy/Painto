@@ -125,7 +125,7 @@ class PaintoCanvasView(context: Context) : View(context) {
         val focusX = (x0 + x1) / 2f
         val focusY = (y0 + y1) / 2f
         val distance = hypot((x1 - x0).toDouble(), (y1 - y0).toDouble()).toFloat()
-        zoomFactor = (pinchStartZoom * (distance / pinchStartDistance)).coerceIn(0.25f, 8f)
+        zoomFactor = (pinchStartZoom * (distance / pinchStartDistance)).coerceIn(0.25f, 128f)
         scale = fitScale * zoomFactor
         val centeredX = (width.toFloat() - document.width * fitScale) / 2f
         val centeredY = (height.toFloat() - document.height * fitScale) / 2f
